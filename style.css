@@ -1,0 +1,22 @@
+* { box-sizing: border-box; margin: 0; }
+body { font: 1.3rem/1.6 system-ui, sans-serif; color: #10261f; background: #f7fbff; }
+header { text-align: center; padding: 5rem 1rem; color: #fff; font-size: 1.6rem;
+  background: linear-gradient(120deg, #137a3f, #3346c7, #c92a5a, #a85d00);
+  background-size: 300% 300%; animation: flow 14s ease infinite alternate; }
+h1 { font-size: clamp(3rem, 10vw, 7rem); line-height: 1.1; }
+h2 { font-size: clamp(2.2rem, 5vw, 3.5rem); margin-bottom: 1rem; }
+section { padding: 3rem max(1rem, calc((100% - 1000px) / 2)); }
+.blue { background: #e5efff; } .blue h2 { color: #3346c7; }
+.green { background: #e3f6dc; } .green h2 { color: #137a3f; }
+.pink { background: #ffe8ef; } .pink h2 { color: #c92a5a; }
+label { display: inline-block; margin: 0 1rem 1rem 0; }
+select { font: inherit; padding: .3rem; }
+fieldset { border: 0; padding: 0; } fieldset label { font-size: 1.1rem; }
+.chart { position: relative; height: 480px; background: #fff; padding: 1rem; }
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 1.1rem; }
+td, th { border-bottom: 1px solid #99a; padding: .4rem; text-align: left; }
+img { width: 100%; height: auto; }
+#message { color: #b00020; font-weight: bold; white-space: pre-line; }
+footer { text-align: center; padding: 2rem; }
+@keyframes flow { to { background-position: 100% 100%; } }
+@media (prefers-reduced-motion: reduce) { header { animation: none; } }
