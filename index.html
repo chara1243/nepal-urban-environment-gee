@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GreenHeat Nepal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>GreenHeat Nepal</h1>
+    <p>Urban growth, surface heat and forest change</p>
+    <p>By Charan Bhattarai</p>
+  </header>
+
+  <section class="blue">
+    <h2>Explore the data</h2>
+    <label>Variable <select id="variable">
+      <option value="lst_c">Surface temperature (°C)</option>
+      <option value="airtemp_c">Air temperature (°C)</option>
+      <option value="ndvi">NDVI (greenness)</option>
+      <option value="rain_mm">Rainfall (mm per year)</option>
+      <option value="no2">NO2 (µmol/m²)</option>
+    </select></label>
+    <label>From <select id="from"></select></label>
+    <label>To <select id="to"></select></label>
+    <fieldset id="zones"><legend>Zones</legend></fieldset>
+    <p id="message" role="alert"></p>
+    <div class="chart"><canvas id="chart"></canvas></div>
+    <table id="summary"></table>
+  </section>
+
+  <section class="green">
+    <h2>Land cover map</h2>
+    <img src="images/landcover-map.png" alt="Dynamic World land cover of Nepal with city and protected area boundaries">
+    <p>Dark green: trees. Orange: crops. Red: built-up. Yellow: shrub. Grey: bare ground.
+    Red outlines: cities. Green outlines: protected areas. Basemap © Google.</p>
+  </section>
+
+  <section class="pink">
+    <h2>Limitations</h2>
+    <ul>
+      <li>Surface temperature is affected by cloud and satellite orbit drift. It is not air temperature.</li>
+      <li>Air temperature (about 11 km) and rainfall (about 5 km) are coarse for city comparisons.</li>
+      <li>NO2 has only seven years of data.</li>
+      <li>Zones differ greatly in elevation, so differences between them do not show cause.</li>
+    </ul>
+  </section>
+
+  <footer><a href="https://github.com/chara1243">github.com/chara1243</a></footer>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
