@@ -1,3 +1,4 @@
+![GreenHeat Nepal](assets/banner.svg)
 # GreenHeat Nepal
 Urban growth, surface heat and forest change in Nepal.
 
