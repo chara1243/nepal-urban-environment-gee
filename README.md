@@ -1,13 +1,42 @@
 ![GreenHeat Nepal](assets/banner.svg)
 # GreenHeat Nepal
-Urban growth, surface heat and forest change in Nepal.
 
-Author: Charan Bhattarai
+**Urban Growth, Surface Heat and Forest Change**
 
-Website: https://chara1243.github.io/nepal-urban-environment-gee/
+Author: **Charan Bhattarai**
 
-Data were derived with Google Earth Engine (MODIS, ERA5-Land, CHIRPS, Sentinel-5P, Dynamic World).
-The trend slopes are descriptive and are not tested for significance on the website.
+## [Open the dashboard](https://chara1243.github.io/nepal-urban-environment-gee/)
+
+## Study area
+Dhangadhi, Biratnagar, Bharatpur, Pokhara, Nepal's protected areas and a 5 km ring around them.
+
+## Data
+| File | Variable | Source | Years |
+|---|---|---|---|
+| timeseries_lst_c.csv | Daytime surface temperature (°C) | MODIS | 2001–2025 |
+| timeseries_airtemp_c.csv | Air temperature (°C) | ERA5-Land | 2001–2025 |
+| timeseries_ndvi.csv | Vegetation greenness | MODIS | 2001–2025 |
+| timeseries_rain_mm.csv | Annual rainfall (mm) | CHIRPS | 2001–2025 |
+| timeseries_no2.csv | Tropospheric NO2 (µmol/m²) | Sentinel-5P | 2019–2025 |
+
+## Features
+- Line, bar and scatter charts with hover values
+- Year and zone filters
+- Full data table and land cover map
+
+## Project files
+- `index.html`: page content
+- `style.css`: design
+- `app.js`: data loading and charts
+- `data/`: CSV files
+- `images/`: land cover map
+
+## Method
+Data were processed in Google Earth Engine. Trends are shown as Sen's slope.
+
+## Limitations
+Results are descriptive. Surface temperature is affected by cloud and satellite orbit drift.
+Differences between zones do not show cause.
 ## Earth Engine code
 [View the script](gee/nepal_urban_environment_dashboard.js)
 
